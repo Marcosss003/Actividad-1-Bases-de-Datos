@@ -66,7 +66,7 @@ Las pruebas realizadas permiten comprobar cómo Oracle responde ante operaciones
 
 **Marcos Saenz**
 
-Grado en Ingeniería Informática
+Grado en Diseño y Desarrollo de Videojuegos
 
 Universidad Internacional de La Rioja (UNIR)
 
