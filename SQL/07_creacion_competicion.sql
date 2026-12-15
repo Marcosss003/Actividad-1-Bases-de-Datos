@@ -1,4 +1,3 @@
-
 CREATE TABLE competicion (
     idCom VARCHAR2(5) NOT NULL,
     nombreCom VARCHAR2(100) NOT NULL,
