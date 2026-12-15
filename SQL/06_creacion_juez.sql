@@ -1,4 +1,7 @@
 CREATE TABLE juez (
-    idJuez NUMBER(5) PRIMARY KEY,
-    nombreJuez VARCHAR2(100) NOT NULL
+    idJuez VARCHAR2(5) NOT NULL,
+    nombreJuez VARCHAR2(100) NOT NULL,
+
+    CONSTRAINT pk_juez
+        PRIMARY KEY (idJuez)
 );
